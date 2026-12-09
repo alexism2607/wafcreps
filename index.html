@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e3e9d6">
+  <meta name="description" content="Explora la carta de Coffee Waf & Crep’s. Waffles, crepes, platos salados y bebidas en una experiencia interactiva.">
+  <title>Coffee Waf & Crep’s · La carta</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preload" href="assets/dm-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="carta.js"></script>
+  <script defer src="escena.js"></script>
+  <script defer src="visor.js"></script>
+  <script defer src="pagina.js"></script>
+</head>
+<body>
+<a class="skip" href="#carta">Ir a la carta</a>
+<header class="masthead" id="inicio">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#inicio" aria-label="Coffee Waf & Crep’s, inicio">
+      <img src="assets/logo.png" width="50" height="50" alt="">
+      <span><small>COFFEE</small><b>Waf &amp; Crep’s</b></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a class="active" href="#inicio">Inicio</a><a href="#carta">La carta</a><a href="#galeria">Galería</a>
+    </nav>
+    <button id="motion" type="button" class="motion" aria-label="Pausar movimiento" aria-pressed="true"><span class="motion-bars" aria-hidden="true"></span><span class="motion-text">Pausar giro</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> Café &amp; crepería</p>
+        <h1 id="hero-title">Dulce, salado<br><em>y fresco.</em></h1>
+        <p class="intro">Waffles, crepes y platos salados. Elige tu antojo y acompáñalo con una bebida de la casa.</p>
+        <div class="hero-actions"><a class="button" href="#carta"><span class="book-icon" aria-hidden="true"></span>Explorar la carta</a><a class="text-link" href="#galeria">Ver galería</a></div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="sun-disc" aria-hidden="true"></div>
+        <div class="orbit" aria-hidden="true"></div>
+        <div class="spark spark-one" aria-hidden="true">✦</div><div class="spark spark-two" aria-hidden="true">✧</div>
+        <div class="scene-caption"><span id="model-name">Waffle clásico</span><i aria-hidden="true"></i></div>
+        <div class="plate-shadow" aria-hidden="true"></div>
+        <div id="viewport" class="viewport" tabindex="0" role="group" aria-label="Waffle en tres dimensiones" aria-describedby="scene-help">
+          <img class="poster" src="assets/waffle.png" alt="Waffle con crema y fresas en un plato de cerámica." fetchpriority="high">
+        </div>
+        <span id="scene-help" class="sr-only">Arrastra horizontalmente o utiliza las flechas izquierda y derecha para girar el plato. Pulsa Inicio para volver a la posición inicial.</span>
+        <div class="gesture"><span class="spin-icon" aria-hidden="true">⟳</span><span>Arrastra para girar</span></div>
+      </div>
+    </div>
+  </section>
+  <section id="carta" class="menu-section wrap" aria-labelledby="menu-title">
+    <div class="section-head">
+      <div><p class="eyebrow"><i></i> El menú</p><h2 id="menu-title">Nuestra carta<span>.</span></h2></div>
+      <div class="filters" role="group" aria-label="Filtrar la carta por categoría" id="filters"></div>
+    </div>
+    <p class="price-note" id="price-note"></p>
+    <div id="products" class="products"></div>
+    <p class="sr-only" role="status" id="menu-status"></p>
+  </section>
+  <section id="galeria" class="gallery-section" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow"><i></i> Galería</p><h2 id="gallery-title">En nuestra mesa<span>.</span></h2></div></div>
+      <div class="gallery-grid" id="gallery"></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot-inner">
+  <a href="#inicio" class="brand footer-brand"><img src="assets/logo.png" width="44" height="44" alt=""><span><small>COFFEE</small><b>Waf &amp; Crep’s</b></span></a>
+  <div class="footer-social">
+    <span class="social-handle">@wafcreps</span>
+    <div class="social-profiles">
+      <a href="https://www.instagram.com/wafcreps/" aria-label="Instagram de @wafcreps">Instagram</a>
+      <a href="https://www.tiktok.com/@wafcreps" aria-label="TikTok de @wafcreps">TikTok</a>
+    </div>
+  </div>
+  <div class="foot-links"><a href="#carta">La carta</a><a href="#galeria">Galería</a><a href="#inicio">Volver al inicio</a></div>
+</div></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="dialog-shell">
+    <button id="close-detail" class="close" type="button" aria-label="Cerrar">×</button>
+    <div class="detail-image"><img id="detail-img" alt=""></div>
+    <div class="detail-copy"><p class="eyebrow" id="detail-cat"></p><h2 id="detail-title"></h2><p id="detail-desc"></p><strong id="detail-price"></strong><small id="detail-note"></small>
+      <div class="gallery-controls" hidden><button type="button" id="previous">Anterior</button><span id="gallery-count"></span><button type="button" id="next">Siguiente</button></div>
+    </div>
+  </div>
+</dialog>
+<noscript><p>Activa JavaScript para girar el waffle y consultar los productos de la carta.</p></noscript>
+</body></html>
