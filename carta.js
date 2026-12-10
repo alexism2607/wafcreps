@@ -9,7 +9,7 @@ window.CARTA = {
     {
       "id": "waffle",
       "nombre": "Waffle clásico",
-      "precio": 15000,
+      "precio": 5,
       "categoria": "Dulces",
       "imagen": "assets/waffle.png",
       "modelo": true,
@@ -19,7 +19,7 @@ window.CARTA = {
     {
       "id": "arroz",
       "nombre": "Arroz de la casa",
-      "precio": 18000,
+      "precio": 10,
       "categoria": "Salados",
       "imagen": "assets/arroz.jpg",
       "posicion": "50% 55%",
@@ -29,7 +29,7 @@ window.CARTA = {
     {
       "id": "bebida",
       "nombre": "Bebida frutal",
-      "precio": 7000,
+      "precio": 1.50,
       "categoria": "Bebidas",
       "imagen": "assets/bebidas.jpg",
       "posicion": "50% 71%",
@@ -39,7 +39,7 @@ window.CARTA = {
     {
       "id": "crepe",
       "nombre": "Crepe dulce",
-      "precio": 12000,
+      "precio": 4.50,
       "categoria": "Dulces",
       "imagen": "assets/crepe.jpg",
       "posicion": "50% 48%",
@@ -49,7 +49,7 @@ window.CARTA = {
     {
       "id": "pasta",
       "nombre": "Pasta salteada",
-      "precio": 17000,
+      "precio": 8.50,
       "categoria": "Salados",
       "imagen": "assets/pasta.jpg",
       "posicion": "50% 53%",
